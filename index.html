@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="[Nombre de la cafetería] - Café de especialidad, pastelería artesanal y un espacio cálido para disfrutar cada momento."
+  />
+  <title>[Nombre de la cafetería] | Café de especialidad</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <header class="header" id="header">
+    <div class="container nav">
+      <a href="#inicio" class="brand" aria-label="Ir al inicio">
+        <strong>[Nombre]</strong>
+        <span>Cafetería</span>
+      </a>
+
+      <nav>
+        <button class="nav-toggle" id="navToggle" aria-label="Abrir menú">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#nosotros">Nosotros</a></li>
+          <li><a href="#menu">Menú</a></li>
+          <li><a href="#galeria">Galería</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <a class="btn btn-primary nav-cta" href="https://wa.me/5490000000000" target="_blank" rel="noopener noreferrer">
+        Pedir ahora
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="container">
+        <div class="hero-content" data-reveal>
+          <span class="eyebrow">Café de especialidad · Pastelería artesanal</span>
+          <h1>Un espacio donde cada taza se disfruta</h1>
+          <p>
+            Café de calidad, sabores artesanales y un ambiente cálido pensado para compartir,
+            relajarse o hacer una pausa en el día.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#menu" class="btn btn-primary">Ver menú</a>
+            <a href="https://wa.me/5490000000000" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              Escribir por WhatsApp
+            </a>
+          </div>
+
+          <div class="badge-row">
+            <span class="badge">Café de especialidad</span>
+            <span class="badge">Pastelería artesanal</span>
+            <span class="badge">WiFi</span>
+            <span class="badge">Take away</span>
+            <span class="badge">Ambiente cálido</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="nosotros">
+      <div class="container about-grid">
+        <div data-reveal>
+          <h2 class="section-title">Mucho más que una cafetería</h2>
+          <p class="section-subtitle">
+            En <strong>[Nombre de la cafetería]</strong> creemos que cada visita merece una experiencia especial.
+            Por eso combinamos café seleccionado, recetas artesanales y un lugar pensado para disfrutar cada momento.
+          </p>
+          <p>
+            Esta plantilla está preparada para que reemplaces el texto con la historia real del cliente,
+            sumes fotos del local y adaptes la propuesta visual según su identidad de marca.
+          </p>
+          <br />
+          <a href="#contacto" class="btn btn-primary">Quiero adaptar esta web</a>
+        </div>
+
+        <div class="about-image" data-reveal>
+          <img src="./img/about.jpg" alt="Interior cálido de una cafetería" />
+          <div class="floating-card">
+            <strong>Diseñada para convertir</strong>
+            <p>Menú visible, ubicación clara y contacto rápido por WhatsApp e Instagram.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="destacados">
+      <div class="container">
+        <div data-reveal>
+          <h2 class="section-title">Favoritos de la casa</h2>
+          <p class="section-subtitle">
+            Productos destacados listos para personalizar con imágenes, nombres, precios y descripciones reales del cliente.
+          </p>
+        </div>
+
+        <div class="cards-grid">
+          <article class="card" data-reveal>
+            <img src="./img/producto-1.jpg" alt="Cappuccino servido en taza" />
+            <div class="card-body">
+              <span class="tag">Más pedido</span>
+              <h3>Cappuccino clásico</h3>
+              <p>Espresso intenso, leche vaporizada y una espuma suave en el equilibrio perfecto.</p>
+              <div class="price-row">
+                <span class="price">$[precio]</span>
+                <a href="#menu">Ver más</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-reveal>
+            <img src="./img/producto-2.jpg" alt="Cheesecake servido en plato" />
+            <div class="card-body">
+              <span class="tag">Pastelería</span>
+              <h3>Cheesecake artesanal</h3>
+              <p>Cremoso, delicado y perfecto para acompañar cualquier pausa del día.</p>
+              <div class="price-row">
+                <span class="price">$[precio]</span>
+                <a href="#menu">Ver más</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-reveal>
+            <img src="./img/producto-3.jpg" alt="Brunch servido con café" />
+            <div class="card-body">
+              <span class="tag">Brunch</span>
+              <h3>Tostado especial</h3>
+              <p>Una opción versátil y sabrosa para desayunos, almuerzos livianos o meriendas.</p>
+              <div class="price-row">
+                <span class="price">$[precio]</span>
+                <a href="#menu">Ver más</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="menu">
+    <div class="container">
+        <div data-reveal>
+        <span class="section-kicker">Nuestra carta</span>
+        <h2 class="section-title">Sabores para cada momento</h2>
+        <p class="section-subtitle">
+            Explorá la carta por categorías. Esta estructura queda mucho mejor para cliente real y después podés cargar productos reales sin tocar el diseño.
+        </p>
+        </div>
+
+        <div class="menu-filters" data-reveal>
+        <button class="menu-filter-btn active" data-filter="all" type="button">Todos</button>
+        <button class="menu-filter-btn" data-filter="cafe" type="button">Cafés</button>
+        <button class="menu-filter-btn" data-filter="pasteleria" type="button">Pastelería</button>
+        <button class="menu-filter-btn" data-filter="brunch" type="button">Brunch</button>
+        </div>
+
+        <div class="menu-search-wrap" data-reveal>
+        <input
+            type="text"
+            id="menuSearch"
+            class="menu-search"
+            placeholder="Buscar por producto o descripción..."
+            aria-label="Buscar productos del menú"
+        />
+        </div>
+
+        <div class="menu-toolbar" data-reveal>
+        <p class="menu-results" id="menuResults" aria-live="polite">Mostrando 0 productos</p>
+        </div>
+
+        <div class="menu-grid" id="menuGrid"></div>
+
+        <div class="menu-cta" data-reveal>
+        <a href="#contacto" class="btn btn-primary">Pedir carta completa</a>
+        </div>
+    </div>
+    </section>
+
+    <section class="section section-soft benefits-section">
+      <div class="container">
+        <div data-reveal>
+          <span class="section-kicker">La experiencia</span>
+          <h2 class="section-title">Pensado para disfrutar</h2>
+          <p class="section-subtitle">
+            Cada detalle está pensado para que la experiencia se sienta cálida, rica y memorable desde el primer momento.
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature" data-reveal>
+            <div class="feature-icon">☕</div>
+            <h3>Granos seleccionados</h3>
+            <p>Café de calidad y preparaciones cuidadas para lograr sabor, aroma y consistencia en cada taza.</p>
+          </article>
+
+          <article class="feature" data-reveal>
+            <div class="feature-icon">🥐</div>
+            <h3>Propuesta artesanal</h3>
+            <p>Opciones dulces y saladas para desayunos, meriendas, brunch y pausas durante todo el día.</p>
+          </article>
+
+          <article class="feature" data-reveal>
+            <div class="feature-icon">✨</div>
+            <h3>Ambiente con identidad</h3>
+            <p>Un espacio cómodo, visualmente cuidado y pensado para compartir, relajarse o trabajar un rato.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="galeria">
+        <div class="container">
+            <div data-reveal>
+            <h2 class="section-title">Un lugar para volver</h2>
+            <p class="section-subtitle">
+                Reemplazá estas imágenes por fotos reales del local, productos, barra, mesas y ambientación.
+            </p>
+            </div>
+
+            <div class="gallery-grid">
+            <div
+                class="gallery-item"
+                data-reveal
+                data-image="./img/galeria-1.jpg"
+                data-caption="Mesa servida en cafetería"
+            >
+                <img src="./img/galeria-1.jpg" alt="Mesa servida en cafetería" />
+            </div>
+
+            <div
+                class="gallery-item"
+                data-reveal
+                data-image="./img/galeria-2.jpg"
+                data-caption="Preparación de café"
+            >
+                <img src="./img/galeria-2.jpg" alt="Preparación de café" />
+            </div>
+
+            <div
+                class="gallery-item"
+                data-reveal
+                data-image="./img/galeria-3.jpg"
+                data-caption="Taza de café sobre mesa"
+            >
+                <img src="./img/galeria-3.jpg" alt="Taza de café sobre mesa" />
+            </div>
+
+            <div
+                class="gallery-item"
+                data-reveal
+                data-image="./img/galeria-4.jpg"
+                data-caption="Pastelería y café en cafetería"
+            >
+                <img src="./img/galeria-4.jpg" alt="Pastelería y café en cafetería" />
+            </div>
+
+            <div
+                class="gallery-item"
+                data-reveal
+                data-image="./img/galeria-5.jpg"
+                data-caption="Brunch servido"
+            >
+                <img src="./img/galeria-5.jpg" alt="Brunch servido" />
+            </div>
+
+            <div
+                class="gallery-item"
+                data-reveal
+                data-image="./img/galeria-6.jpg"
+                data-caption="Barra de cafetería"
+            >
+                <img src="./img/galeria-6.jpg" alt="Barra de cafetería" />
+            </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section section-soft">
+      <div class="container">
+        <div data-reveal>
+          <h2 class="section-title">Lo que dicen nuestros clientes</h2>
+          <p class="section-subtitle">
+            Testimonios de ejemplo para maquetar la sección. Después podés cambiarlos por reseñas reales de Google o Instagram.
+          </p>
+        </div>
+
+        <div class="testimonials-grid">
+          <article class="testimonial" data-reveal>
+            <div class="stars">★★★★★</div>
+            <h3>Ambiente hermoso</h3>
+            <p>Excelente atención, un café increíble y un lugar al que dan ganas de volver.</p>
+            <div class="testimonial-footer">[Cliente 1]</div>
+          </article>
+
+          <article class="testimonial" data-reveal>
+            <div class="stars">★★★★★</div>
+            <h3>Ideal para una pausa</h3>
+            <p>Perfecto para desayunar, merendar o trabajar un rato con algo rico.</p>
+            <div class="testimonial-footer">[Cliente 2]</div>
+          </article>
+
+          <article class="testimonial" data-reveal>
+            <div class="stars">★★★★★</div>
+            <h3>Se nota el detalle</h3>
+            <p>Desde el ambiente hasta los productos, todo transmite calidez y calidad.</p>
+            <div class="testimonial-footer">[Cliente 3]</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contacto">
+      <div class="container location-grid">
+        <div class="contact-card" data-reveal>
+          <h2 class="section-title">Vení a conocernos</h2>
+          <ul class="contact-list">
+            <li>
+              <span class="contact-icon">📍</span>
+              <div>
+                <strong>Dirección</strong>
+                [Dirección del local]
+              </div>
+            </li>
+            <li>
+              <span class="contact-icon">🕒</span>
+              <div>
+                <strong>Horarios</strong>
+                Lunes a sábado de [08:00] a [20:00] <br />
+                Domingos de [09:00] a [13:00]
+              </div>
+            </li>
+            <li>
+              <span class="contact-icon">💬</span>
+              <div>
+                <strong>WhatsApp</strong>
+                +54 9 [número]
+              </div>
+            </li>
+            <li>
+              <span class="contact-icon">📷</span>
+              <div>
+                <strong>Instagram</strong>
+                @[usuario]
+              </div>
+            </li>
+          </ul>
+
+          <div class="hero-actions">
+            <a href="https://wa.me/5490000000000" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+              Escribir por WhatsApp
+            </a>
+            <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              Ver Instagram
+            </a>
+          </div>
+        </div>
+
+        <div class="map-frame" data-reveal>
+          <iframe
+            src="https://www.google.com/maps?q=Cordoba%20Argentina&z=14&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Mapa de ubicación"
+          ></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta">
+      <div class="container">
+        <div class="cta-box" data-reveal>
+          <h2 class="section-title">Tu próxima pausa favorita te está esperando</h2>
+          <p>
+            Esta base ya está lista para convertirse en una web real de cliente. Solo falta reemplazar textos, fotos,
+            logo, menú y datos de contacto.
+          </p>
+          <div class="hero-actions cta-actions">
+            <a href="#menu" class="btn btn-primary">Ver menú</a>
+            <a href="#contacto" class="btn btn-secondary">Contactar</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>[Nombre de la cafetería]</h3>
+          <p>
+            Café de especialidad, sabores artesanales y una experiencia pensada para disfrutar cada momento.
+          </p>
+        </div>
+
+        <div>
+          <h4>Navegación</h4>
+          <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#nosotros">Nosotros</a></li>
+            <li><a href="#menu">Menú</a></li>
+            <li><a href="#galeria">Galería</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Contacto</h4>
+          <ul class="footer-contact">
+            <li><span>📍</span> [Dirección del local]</li>
+            <li><span>💬</span> +54 9 [número]</li>
+            <li><span>📷</span> @[usuario]</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        © 2026 [Nombre de la cafetería]. Todos los derechos reservados.
+      </div>
+    </div>
+  </footer>
+
+  <a
+    class="whatsapp-float"
+    href="https://wa.me/5490000000000"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Escribir por WhatsApp"
+  >
+    ✆
+  </a>
+
+    <div class="lightbox" id="lightbox" aria-hidden="true">
+        <div class="lightbox-backdrop"></div>
+
+        <button class="lightbox-close" id="lightboxClose" aria-label="Cerrar imagen">×</button>
+
+        <button class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Imagen anterior">
+            ‹
+        </button>
+
+        <div class="lightbox-content">
+            <div class="lightbox-image-wrap">
+            <img id="lightboxImage" src="" alt="" />
+            </div>
+
+            <div class="lightbox-meta">
+            <p class="lightbox-caption" id="lightboxCaption"></p>
+            <span class="lightbox-counter" id="lightboxCounter">1 / 6</span>
+            </div>
+        </div>
+
+        <button class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Imagen siguiente">
+            ›
+        </button>
+    </div>
+
+  <script src="./js/main.js"></script>
+</body>
+</html>
